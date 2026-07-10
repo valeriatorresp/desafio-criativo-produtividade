@@ -1,0 +1,60 @@
+PROMPT:
+
+"Preciso organizar minha rotina e quero sua ajuda.
+
+Sou escritora, casada, mãe de dois meninos, quatro gatos e faço duas faculdades simultaneamente.
+
+Acordo atualmente as 6 e vou dormir as 22.
+
+Preciso obrigatoriamente levar os meninos na escola as 7hs todos os dias além de limpar o quarto dos gatos, tomar banho, me maquiar, estudar, trabalhar, fazer almoço, buscar o mais velho na escola as 11:30 e o mais novo as 14:30.
+
+Nas tarefas rotativas preciso lavar roupas (1 dia), dobrar e guardar (dia seguinte), limpar o chão, trocar roupas de cama e fazer minha depilação.
+
+Gere uma tabela para a semana, considerando também 2x na semana em que eu possa assistir algo na TV com o marido, mesmo que para isso, precise alterar um pouco meu horário de ir pra cama."
+
+RESPOSTA:
+
+"Entendido. Se os fins de semana são dedicados integralmente à família, sua produtividade precisa ser maximizada de segunda a sexta. Com a necessidade de incluir escrita e estudos todos os dias, a chave é intercalar blocos em vez de escolher um ou outro, garantindo que nenhum projeto fique parado por 24h.
+
+Aqui está a estrutura de Segunda a Sexta refinada para o seu ritmo:
+
+Cronograma de Alta Performance (Seg-Sex)
+
+Horário, Atividade, Foco
+05:45 - 07:00,"Despertar, rotina meninos, lanches",Foco: Logística familiar
+07:00 - 08:00,Levar meninos + Retorno,Foco: Check-list mental
+08:00 - 09:30,Estudo (Faculdade 1 ou 2),Foco: Conteúdo denso
+09:30 - 11:00,Escrita (Livro ou Papelaria),Foco: Produção criativa
+11:00 - 12:30,Almoço + Buscar mais velho,Foco: Transição
+12:30 - 14:00,Estudo / Leitura Acadêmica,Foco: Refinamento
+14:00 - 14:30,Deslocamento,
+14:30 - 17:00,Atividades c/ filhos + Tarefas domésticas,Foco: Casa e filhos
+17:00 - 18:30,Escrita / Administração,Foco: Finalização
+18:30 - 20:30,Jantar e rotina filhos,Foco: Família
+20:30 - 22:30,TV com Jorge (2x) ou Estudo Extra,Foco: Conexão / Relax
+
+Organização das Tarefas Rotativas (Pós-escola)
+Como você precisa manter a casa funcional sem perder os blocos de estudo/escrita, execute as tarefas rotativas após as 14:30, junto com as crianças.
+
+Segunda: Lavar roupas (colocar na máquina às 14:30).
+
+Terça: Dobrar e guardar (fazer isso enquanto as crianças brincam).
+
+Quarta: Trocar roupas de cama + Depilação (aproveite o banho do final da tarde).
+
+Quinta: Limpar o chão (atividade rápida).
+
+Sexta: "Limpeza de Primavera" rápida / Organização de estoques da papelaria.
+
+Estratégias para não "travar":
+A Regra da Alternância (Estudo x Escrita): Se a carga de faculdade estiver muito pesada em um dia, reduza a meta de palavras do livro para 200 palavras (o que leva 20 minutos). O objetivo é manter a constância, não o volume.
+
+O Bloco das 17h: Use este tempo para tarefas "mecânicas" de escrita ou papelaria (responder e-mails, organizar pedidos, planejar o próximo capítulo). Deixe a escrita criativa "pesada" para o bloco da manhã, onde seu cérebro está mais fresco.
+
+Depilação e Autoestima: Na quarta-feira, incorpore a depilação à sua rotina de banho/cuidado pessoal após as 14:30. Isso não precisa ser um evento à parte, mas parte do seu ritual de autocuidado.
+
+Noites de TV: Mantenha as noites de quarta e sexta como as suas noites com o Jorge. Como você mencionou que pode ajustar o horário de dormir, nesses dias tente ir para a cama às 23:00, aproveitando esse tempo para relaxar completamente das faculdades e da escrita.
+
+Dica de Ouro: Como você tem 4 gatos, tente fazer a limpeza do quarto deles sempre logo após o café da manhã ou antes de sair, como um "gatilho" para terminar a rotina da casa e começar seu primeiro bloco de foco às 08:00.
+
+Faz sentido para você essa divisão entre manhã (estudo) e tarde/fim de tarde (escrita/administração)?
